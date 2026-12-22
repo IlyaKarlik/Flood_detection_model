@@ -31,10 +31,6 @@ Flood Image Detection — распознавание наводнений
 
 Для демонстрационного тестирования используются две фотографии из открытого архива Геологической службы США (U.S. Geological Survey, USGS).
 
-| Изображение | Описание | Ожидаемый класс | Источник |
-| --- | --- | --- | --- |
-| `flooded_highway` | Затопленная автомобильная дорога в Северной Дакоте | Flooded Scene | [Flooded Highway](https://www.usgs.gov/media/images/flooded-highway) |
-| `green_river` | Река Грин-Ривер в каньоне, штат Юта | Non Flooded | [Green River, Desolation Canyon](https://www.usgs.gov/media/images/powell-150-classic-shot-green-river-ut-desolation-canyon) |
 
 Изображения загружаются автоматически по прямым ссылкам с помощью библиотеки `requests` и преобразуются в формат RGB. Хранить фотографии в репозитории и скачивать отдельный датасет не требуется.
 
